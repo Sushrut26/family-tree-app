@@ -585,3 +585,12 @@ NEE and PLD would now trip the stop-loss on their own.
 **Actions:** none — no sell rule fired, cash inside 5% limit, no scored buy candidate.
 **Lesson:** Holding is a valid cycle; market rebounded after the selloff.
 **Watch next:** real fundamentals re-score of holdings; UNP vs cost.
+
+## Cycle 45 — 2026-12-01 (Tuesday)
+**Account:** $1,004.22 | cash $33.17 (3.3%) | 8 stocks + VOO | vs SPY since inception: +0.42% vs -1.66%
+**Self-audit:** clean — broker positions match state.json; no open orders; C44 START/OK paired.
+**Ranking (live quotes):** all holdings above broker cost except UNP $301.52 (-0.3%); none near -12% stop. No fresh full re-score.
+**New names screened:** ABT (PE 39, fails), PEP (PE 17.9, near lows, no trend confirmation), ADP (at 52-wk high, PE 28) — none cleared the bar.
+**Actions:** none — no sell rule fired, cash inside 5% limit, no scored buy candidate.
+**Lesson:** Holding is a valid cycle; SPY rebounded but book still leads by ~2 pts.
+**Watch next:** real fundamentals/technicals re-score of holdings (owed since C27); PEP trend; UNP vs cost.

@@ -9,8 +9,8 @@
 
 | | |
 |---|---|
-| **Last completed cycle** | 37 — 2026-11-03 (hold, no trades) |
-| **Account value** | $1,035.62 (broker, Fri 2026-10-16 ~11:10 ET) |
+| **Last completed cycle** | 46 — 2026-12-04 (hold, no trades) |
+| **Account value** | $999.13 (broker, Fri 2026-12-04) |
 | **Cash** | $32.11 (3.1%), all spendable |
 | **Positions** | 11 (VOO + 10 stocks) |
 | **vs SPY since inception** | portfolio +1.37% vs SPY +2.84% (Cycle 28) — trailing by ~1.5 pts; safety valve not tripped |

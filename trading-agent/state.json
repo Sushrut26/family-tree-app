@@ -1,6 +1,6 @@
 {
- "last_cycle": 46,
- "last_run": "2026-12-04T16:10:00Z",
+ "last_cycle": 47,
+ "last_run": "2026-12-08T16:10:00Z",
  "account_masked": "\u2022\u2022\u2022\u20226885",
  "benchmark": {
   "ticker": "SPY",
@@ -8,11 +8,11 @@
   "inception_value": 1000.0,
   "inception_date": "2026-07-14",
   "last_check": {
-   "date": "2026-12-04",
-   "spy_price": 730.72,
-   "spy_return_pct": -2.71,
-   "portfolio_value": 999.13,
-   "portfolio_return_pct": -0.09
+   "date": "2026-12-08",
+   "spy_price": 719.96,
+   "spy_return_pct": -4.14,
+   "portfolio_value": 994.71,
+   "portfolio_return_pct": -0.53
   }
  },
  "benchmark_history": [
@@ -201,12 +201,18 @@
    "date": "2026-12-04",
    "spy_return_pct": -2.71,
    "portfolio_return_pct": -0.09
+  },
+  {
+   "cycle": 47,
+   "date": "2026-12-08",
+   "spy_return_pct": -4.14,
+   "portfolio_return_pct": -0.53
   }
  ],
  "portfolio_snapshot": {
-  "total_value": "999.13",
-  "cash": "33.17",
-  "note": "C46 hold, no trades"
+  "total_value": "994.71",
+  "cash": "33.47",
+  "note": "C47 hold, no trades"
  },
  "holdings": [
   {
@@ -424,5 +430,5 @@
   "Ops: always git fetch before judging state (stale-clone false alarm, 2026-08-05); required files can be silently gitignored (*.log, C11).",
   "C39: NVDA stop-loss fired mechanically (-19.9% vs cost, below falling SMA50 $219) after the pre-earnings slide; the -12% rule is checked every cycle, not just when near."
  ],
- "notes": "Cycle 46 (2026-12-04): no trades; 8 stocks + VOO, cash 3.3%. SPY -1.1% intraday; all holdings above broker cost (UNP +0.5%, AMZN +0.4%). No stops near. Full fundamentals re-score of holdings still owed."
+ "notes": "Cycle 47 (2026-12-08): no trades; 8 stocks + VOO, cash 3.4%. Only UNP below cost (-2.6%); no stops near. Full fundamentals re-score of holdings and real funnel still owed."
 }

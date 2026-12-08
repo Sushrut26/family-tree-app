@@ -603,3 +603,12 @@ NEE and PLD would now trip the stop-loss on their own.
 **Actions:** none — no sell rule fired, cash inside 5% limit, no scored buy candidate.
 **Lesson:** Lead over SPY widened to ~2.6 pts in a down tape; holding is valid.
 **Watch next:** real fundamentals/technicals re-score of holdings and 2 new names; MSFT/AMZN weakness.
+
+## Cycle 47 — 2026-12-08 (Tuesday)
+**Account:** $994.71 | cash $33.47 (3.4%) | 8 stocks + VOO | vs SPY since inception: -0.53% vs -4.14%
+**Self-audit:** clean — broker positions match state.json; no open orders; C46 START/OK paired.
+**Ranking (live quotes):** all holdings above broker cost except UNP $294.65 (-2.6%); none near -12% stop. No fresh full re-score.
+**New names screened:** PEP $137.4, ABBV $290.6, MDT $94.8 (MDT back above the ~$86 failure level) — quotes only, none cleared the bar.
+**Actions:** none — no sell rule fired, cash inside 5% limit, no scored buy candidate.
+**Lesson:** Lead over SPY widened to ~3.6 pts as SPY slid; holding is valid.
+**Watch next:** real fundamentals/technicals re-score (owed since C27); MDT/ABBV trend check; UNP vs cost.

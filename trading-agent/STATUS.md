@@ -9,10 +9,10 @@
 
 | | |
 |---|---|
-| **Last completed cycle** | 46 — 2026-12-04 (hold, no trades) |
-| **Account value** | $999.13 (broker, Fri 2026-12-04) |
-| **Cash** | $32.11 (3.1%), all spendable |
-| **Positions** | 11 (VOO + 10 stocks) |
+| **Last completed cycle** | 50 — 2026-12-18 (hold, no trades) |
+| **Account value** | $979.32 (broker, Fri 2026-12-18) |
+| **Cash** | $33.89 (3.5%), all spendable |
+| **Positions** | 9 (VOO + 8 stocks) |
 | **vs SPY since inception** | portfolio +1.37% vs SPY +2.84% (Cycle 28) — trailing by ~1.5 pts; safety valve not tripped |
 | **Realized P&L (all-time)** | ≈ −$14.52 (was +$6.84; Cycle 28's three sells realized −$21.36) |
 | **Next scheduled run** | **Tue 2026-10-06 14:00 UTC** — owner session places the staged buys; then the regular cycles Tue + Fri 15:00 UTC |

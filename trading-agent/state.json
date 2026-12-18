@@ -1,6 +1,6 @@
 {
- "last_cycle": 49,
- "last_run": "2026-12-15T16:10:00Z",
+ "last_cycle": 50,
+ "last_run": "2026-12-18T16:10:00Z",
  "account_masked": "\u2022\u2022\u2022\u20226885",
  "benchmark": {
   "ticker": "SPY",
@@ -8,20 +8,14 @@
   "inception_value": 1000.0,
   "inception_date": "2026-07-14",
   "last_check": {
-   "date": "2026-12-15",
-   "spy_price": 694.11,
-   "spy_return_pct": -7.58,
-   "portfolio_value": 950.69,
-   "portfolio_return_pct": -4.93
+   "date": "2026-12-18",
+   "spy_price": 725.02,
+   "spy_return_pct": -3.47,
+   "portfolio_value": 979.32,
+   "portfolio_return_pct": -2.07
   }
  },
  "benchmark_history": [
-  {
-   "cycle": 20,
-   "date": "2026-09-08",
-   "spy_return_pct": 2.21,
-   "portfolio_return_pct": 1.92
-  },
   {
    "cycle": 21,
    "date": "2026-09-11",
@@ -195,12 +189,18 @@
    "date": "2026-12-15",
    "spy_return_pct": -7.58,
    "portfolio_return_pct": -4.93
+  },
+  {
+   "cycle": 50,
+   "date": "2026-12-18",
+   "spy_return_pct": -3.47,
+   "portfolio_return_pct": -2.07
   }
  ],
  "portfolio_snapshot": {
-  "total_value": "950.69",
+  "total_value": "979.32",
   "cash": "33.89",
-  "note": "C49 hold, no trades"
+  "note": "C50 hold, no trades"
  },
  "holdings": [
   {
@@ -418,5 +418,5 @@
   "Ops: always git fetch before judging state (stale-clone false alarm, 2026-08-05); required files can be silently gitignored (*.log, C11).",
   "C39: NVDA stop-loss fired mechanically (-19.9% vs cost, below falling SMA50 $219) after the pre-earnings slide; the -12% rule is checked every cycle, not just when near."
  ],
- "notes": "Cycle 49 (2026-12-15): no trades; 8 stocks + VOO, cash 3.6%. UNP -6.8% vs cost (stop needs -12% and trend 1). Full re-score and real funnel still owed."
+ "notes": "Cycle 50 (2026-12-18): no trades; 8 stocks + VOO, cash 3.5%. Trend vs SMA50: MSFT/XOM trend 1 (above cost, no stop); UNP -6.1% vs cost, trend 2. Stop needs -12% AND trend 1. Full 5-factor re-score still owed."
 }

@@ -630,3 +630,12 @@ NEE and PLD would now trip the stop-loss on their own.
 **Actions:** none — no sell rule fired, cash inside 5% limit, no scored buy candidate.
 **Lesson:** Lead over SPY ~2.7 pts in a falling tape; holding is valid, but the owed re-score is now overdue.
 **Watch next:** real fundamentals/technicals re-score and 2 new names; UNP vs cost (-12% stop).
+
+## Cycle 50 — 2026-12-18 (Friday)
+**Account:** $979.32 | cash $33.89 (3.5%) | 8 stocks + VOO | vs SPY since inception: -2.07% vs -3.47%
+**Self-audit:** clean — broker positions match state.json; no open orders or orders since 12-11; C49 START/OK paired.
+**Ranking (live, trend vs SMA50):** V 4 (+3.6%, rising), AMZN 3-4 (+3.5%, flat), PGR 3 (+0.6%), LLY 2 (-2.8%), LIN 2 (-2.6%), UNP 2 (-3.3%, -6.1% vs cost), XOM 1 (-8.6%, falling; +0.3% vs cost), MSFT 1 (-10.4%, falling; +6.4% vs cost). Quality/valuation/catalyst re-score still owed.
+**New names screened:** MDT $93.1 PE 18, trend 2 (3.3% below rising SMA50) — no; ABBV $282.6 PE 49, neg. book, trend 3 — no; COST PE 46.5 — no; PEP PE 17, 4.3% yield, no trend data — no. None cleared 18/25.
+**Actions:** none — no stop-loss (needs -12% and trend 1; none near), no scored buy, cash inside 5%.
+**Lesson:** MSFT and XOM are trend-1 but above cost, so the mechanical stop correctly stays silent; don't add to either.
+**Watch next:** MSFT/XOM cost cushion (+6%/0%); UNP vs -12% stop (~$266); full re-score of holdings.

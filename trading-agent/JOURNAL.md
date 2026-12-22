@@ -639,3 +639,14 @@ NEE and PLD would now trip the stop-loss on their own.
 **Actions:** none — no stop-loss (needs -12% and trend 1; none near), no scored buy, cash inside 5%.
 **Lesson:** MSFT and XOM are trend-1 but above cost, so the mechanical stop correctly stays silent; don't add to either.
 **Watch next:** MSFT/XOM cost cushion (+6%/0%); UNP vs -12% stop (~$266); full re-score of holdings.
+
+## Cycle 51 — 2026-12-22 (Tuesday)
+**Account:** $988.04 | cash $93.88 ($0.89 free + $33 spent; $60 unsettled, staged) | 9 stocks + VOO | vs SPY since inception: -1.20% vs -3.19%
+**Self-audit:** clean — positions and cash matched state.json; no orders since 12-18; C50 START/OK paired.
+**Ranking (full re-score, Q/V/T/C/F):** top AMZN 21, V 20, PGR 20 (MCK 20); bottom XOM 14, MSFT/LLY/LIN/UNP 17.
+**Trend:** AMZN 5, V 5, LIN 3, PGR 3, LLY 2, UNP 2, XOM 1, MSFT 1.
+**New names screened:** MCK 20 — buy; SPGI 19, BRK.B 19, TMO 18 — watchlist; WM, RTX, JPM, HD, PEP, COST — not scored. Both saved scans returned 0 matches.
+**Actions:** SELL VOO $60 (0.089720 @ $668.666), order 6b2a9f89-5852-4611-894f-b7535e48363c, filled, realized -$2.35 — fund a scored buy from excess core.
+BUY MCK $33 (0.030820 @ $1070.71), order 6b2a9f93-04b9-4ce7-862e-99097891722e, filled — score >=18, free slot, specific why_not_voo.
+**Lesson:** The parked VOO excess was usable capital; skipping re-scores for many cycles hid that.
+**Watch next:** staged MCK ~$57 next open session (Dec 25 closed); UNP vs -12% stop (~$266); MSFT/XOM cost cushion; VOO 21% (floor 15%).

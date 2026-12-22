@@ -9,16 +9,14 @@
 
 | | |
 |---|---|
-| **Last completed cycle** | 50 — 2026-12-18 (hold, no trades) |
-| **Account value** | $979.32 (broker, Fri 2026-12-18) |
-| **Cash** | $33.89 (3.5%), all spendable |
-| **Positions** | 9 (VOO + 8 stocks) |
-| **vs SPY since inception** | portfolio +1.37% vs SPY +2.84% (Cycle 28) — trailing by ~1.5 pts; safety valve not tripped |
-| **Realized P&L (all-time)** | ≈ −$14.52 (was +$6.84; Cycle 28's three sells realized −$21.36) |
-| **Next scheduled run** | **Tue 2026-10-06 14:00 UTC** — owner session places the staged buys; then the regular cycles Tue + Fri 15:00 UTC |
-| **Strategy** | **v3 (2026-10-04)** — up to 10 stocks + VOO core ≥15%, ~9% per new stock, cash ≤5% (excess → VOO). **Swap rule:** a candidate ≥3 pts above the weakest holding replaces it. Stop-loss at −12% *and* below a falling 50-day SMA. Mechanical trend score. |
-| **Watchdog** | ⚠️ The external watchdog Routine fires (last: Oct 3) but has **never recorded a check** — it likely lacks repo access. Every cycle now runs its own self-audit instead; see the owner to-dos in README. |
-| **Alerts** | ⏳ **Rotation half-done.** Sells filled Mon 10/05 (NEE, AMT, PLD). Buys staged for Tue 10:00 ET after settlement: PGR $95, XOM +$40, LIN +$45 (only on a confirmed close above its 50-day), remainder into VOO. |
+| **Last completed cycle** | 51 — 2026-12-22 |
+| **Account value** | $988.04 (broker) |
+| **Cash** | $93.88 ($60 unsettled, earmarked; $0.89 free) |
+| **Positions** | 10 (VOO + 9 stocks) |
+| **vs SPY since inception** | portfolio -1.20% vs SPY -3.19%; safety valve not tripped |
+| **Realized P&L (all-time)** | ≈ -$43.84 (broker) |
+| **Staged** | MCK ~$57 top-up, next open session after settlement |
+| **Alerts** | none |
 
 ## Health check — how to tell it's alive
 

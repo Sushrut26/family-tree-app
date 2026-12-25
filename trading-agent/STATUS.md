@@ -9,13 +9,13 @@
 
 | | |
 |---|---|
-| **Last completed cycle** | 51 — 2026-12-22 |
-| **Account value** | $988.04 (broker) |
-| **Cash** | $93.88 ($60 unsettled, earmarked; $0.89 free) |
+| **Last completed cycle** | 52 — 2026-12-25 (market closed) |
+| **Account value** | $1,003.30 (broker, Dec 24 prices) |
+| **Cash** | $61.71 ($57 earmarked for MCK; $4.71 free) |
 | **Positions** | 10 (VOO + 9 stocks) |
-| **vs SPY since inception** | portfolio -1.20% vs SPY -3.19%; safety valve not tripped |
-| **Realized P&L (all-time)** | ≈ -$43.84 (broker) |
-| **Staged** | MCK ~$57 top-up, next open session after settlement |
+| **vs SPY since inception** | portfolio +0.33% vs SPY -1.46%; safety valve not tripped |
+| **Realized P&L (all-time)** | ≈ -$43.85 (broker) |
+| **Staged** | MCK ~$57 top-up, next open session (Dec 28 or later) |
 | **Alerts** | none |
 
 ## Health check — how to tell it's alive
